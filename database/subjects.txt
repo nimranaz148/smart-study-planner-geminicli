@@ -1,0 +1,5 @@
+english;I love pakistan;Easy
+Math; 5 x 2 = 10;Easy
+eng;nnnnnn;Easy
+science;fish lives in water;Easy
+social studies;pakistan;Easy
